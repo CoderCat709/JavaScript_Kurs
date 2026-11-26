@@ -173,6 +173,29 @@ main {
   background: #222;
 }
 
+#filterknapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.filterKnapp {
+  padding: 7px 12px;
+  color: #222;
+  font: inherit;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 13px;
+  cursor: pointer;
+}
+
+.filterKnapp:hover,
+.filterKnapp[aria-pressed="true"] {
+  color: #fff;
+  background: #514d2b;
+}
+
 .leggTilKnapp,
 .fjernKnapp {
   width: fit-content;

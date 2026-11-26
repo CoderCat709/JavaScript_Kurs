@@ -73,3 +73,6 @@ Planer for neste økt
 legge til ferdig pris til produktene
 forbedre UI og UX på nettsiden for et mer moderne design
 fjerne unødvendig kode i nettside, fiks kode som ikke gjør noe spesielt 
+skal jobbe med søkeknappene og få dem til og fungere bedre,
+vise total pris av alle produkter i handlevong, legge til søke funksjonalitet i handevognen
+forbedre UI med produkt filter
