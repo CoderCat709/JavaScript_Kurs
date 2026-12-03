@@ -65,19 +65,31 @@ document.querySelectorAll("[data-legg-i-handlekurv]").forEach((knapp) => {
 
 const filterKnapper = document.querySelectorAll(".filterKnapp");
 
+const filterValg = document.getElementById("filterValg");
+
+function bruk_filter(kategori) {
+    if (kategori === "Alle") {
+        visProdukter(produkter);
+    }
+    else if (kategori === "hoypris") {
+        visProdukter([...produkter].sort((a, b) => b.hoyestepris - a.hoyestepris));
+    }
+    else if (kategori === "lavpris") {
+        visProdukter([...produkter].sort((a, b) => a.minstepris - b.minstepris));
+    }
+    else {
+        visProdukter(produkter.filter(produkt => produkt.kategori === kategori));
+    }
+    if (filterValg) filterValg.value = kategori;
+    filterKnapper.forEach(k => k.setAttribute("aria-pressed", k.dataset.kategori === kategori));
+}
+
 filterKnapper.forEach(knapp => {
-    knapp.addEventListener("click", () => {
-        let kategori = knapp.dataset.kategori;
-        if (kategori === "Alle") {
-            visProdukter(produkter);
-        }
-        else {
-            let filtrerteProdukter = produkter.filter(
-                produkt => produkt.kategori === kategori
-            );
-            visProdukter(filtrerteProdukter);
-        }
-    });
+    knapp.addEventListener("click", () => bruk_filter(knapp.dataset.kategori));
 });
+
+if (filterValg) {
+    filterValg.addEventListener("change", () => bruk_filter(filterValg.value));
+}
 opptater();
 vis_kurv();

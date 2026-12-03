@@ -196,6 +196,28 @@ main {
   background: #514d2b;
 }
 
+#filterValg {
+  display: none;
+  width: 100%;
+  margin-bottom: 16px;
+  padding: 10px 12px;
+  color: #222;
+  font: inherit;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 13px;
+}
+
+@media (max-width: 600px) {
+  #filterValg {
+    display: block;
+  }
+
+  #filterknapper {
+    display: none;
+  }
+}
+
 .leggTilKnapp,
 .fjernKnapp {
   width: fit-content;
