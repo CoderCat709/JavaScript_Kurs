@@ -77,3 +77,6 @@ skal jobbe med søkeknappene og få dem til og fungere bedre,
 vise total pris av alle produkter i handlevong, legge til søke funksjonalitet i handevognen
 forbedre UI med produkt filter
 kanban bord
+Forbedre UI for mobil
+legge til dropdown meny for mobil og ekstra
+legge til notates

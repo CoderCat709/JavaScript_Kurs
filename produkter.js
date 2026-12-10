@@ -1,4 +1,4 @@
-
+// definisjon av alle produkter med ID
 const produkter = [
     {
         id: "tastatur",
@@ -73,10 +73,10 @@ const produkter = [
         hoyestepris: 201
     }
 ];
-
+// definisjon for å lagre ting i handlekurven ved å bruke local storage
 const lagret_kurv = JSON.parse(localStorage.getItem("handlekurv") || "[]");
 let handlekurv = Array.isArray(lagret_kurv) ? lagret_kurv : [];
-
+// funksjon for å lagre i handlekurven
 function save_kurv() {
     localStorage.setItem("handlekurv", JSON.stringify(handlekurv));
 }

@@ -8,6 +8,7 @@ body {
   font: 16px/1.5 Arial, sans-serif;
 }
 
+/* design for hovedmeny og footer, passer på at alt er midtstilt på nettsiden */
 header,
 .hovedmeny,
 footer {
@@ -15,13 +16,13 @@ footer {
   align-items: center;
   gap: 16px;
 }
-
+/* header-logo */
 header .logo img {
   width: 48px;
   height: 48px;
   object-fit: contain;
 }
-
+/* hovedmeny */
 .hovedmeny {
   margin: 12px 0 30px;
   padding-bottom: 12px;
@@ -30,15 +31,16 @@ header .logo img {
   transition: transform 20s, box-shadow 0.2s;
   
 }
-
+/* hovedmeny-lenker */
 .hovedmeny a:hover {
   transform: translateY(-5px);
   box-shadow: 0 2px 1px rgba(0, 0, 0, 0.12);
 }
+/* definisjon som gjør at all tekst er svart */
 a {
   color: #000000;
 }
-
+/* hovedmeny lenker og tilbakeknapp */
 .hovedmeny a,
 .tilbake {
   text-decoration: none;
@@ -49,7 +51,7 @@ a {
   transform: translateY(-4px);
   box-shadow: 0 2px 1px rgba(0, 0, 0, 0.12);
 }
-
+/* kurvlenker */
 .kurvlenke {
   display: inline-flex;
   align-items: center;
@@ -57,13 +59,13 @@ a {
   margin-left: auto;
   text-decoration: none;
 }
-
+/* kurv-lenke bilde */
 .kurvlenke img {
   width: 32px;
   height: 32px;
   object-fit: contain;
 }
-
+/* kurv-lenke span for beskrivelse */
 .kurvlenke span {
   min-width: 1.5em;
   color: #fff;
@@ -76,26 +78,25 @@ main {
   min-height: 55vh;
 }
 
-
+/* butikkintro */
 .butikkintro h2 {
   margin-bottom: 8px;
   font-size: clamp(1.8rem, 5vw, 3rem);
 }
-
+/* seksjonstittel for nettsidene */
 .sectiontittel {
   display: flex;
   align-items: baseline;
   justify-content: space-between;
   gap: 16px;
 }
-
+/* produkter på nettsiden */
 .varer {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   gap: 16px;
 }
-
-
+/* individuelle varer på nettsiden */
 .vare {
   display: flex;
   flex-direction: column;
@@ -107,17 +108,17 @@ main {
   box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
   transition: transform 0.2s, box-shadow 0.2s;
 }
-
+/* hover på forskjellige varer */
 .vare:hover {
   transform: translateY(-4px);
   box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
 }
-
+/* produktlenker */
 .produktlenke {
   color: inherit;
   text-decoration: none;
 }
-
+/* bilder på nettsiden */
 .bilde {
   width: 100%;
   height: 150px;
@@ -126,13 +127,13 @@ main {
   border-radius: 25px;
   border:#000000;
 }
-
+/* varer underoverskift */
 .vare h2 {
   margin: 0;
   font-size: 1.15rem;
 
 }
-
+/* varer undertekst */
 .vare p {
   margin: 0;
 }
@@ -141,7 +142,7 @@ main {
   color: #666;
   font-size: 0.9rem;
 }
-
+/* produkt info og id */
 .produktdetalj {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
@@ -149,14 +150,14 @@ main {
   align-items: center;
   margin-top: 32px;
 }
-
+/* produkt detaljbilde */
 .produktdetaljbilde {
   width: 100%;
   max-height: 320px;
   object-fit: contain;
 }
 
-
+/* kjøpeknapp og definisjoner */
 .kjopsknapp {
   display: inline-block;
   padding: 9px 14px;
@@ -168,18 +169,18 @@ main {
   cursor: pointer;
   border-radius: 14px;
 }
-
+/* hover-effekt for kjøpeknapp */
 .kjopsknapp:hover {
   background: #222;
 }
-
+/* filterknapp for nettsiden */
 #filterknapper {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
   margin-bottom: 16px;
 }
-
+/* filterknapp */
 .filterKnapp {
   padding: 7px 12px;
   color: #222;
@@ -189,13 +190,13 @@ main {
   border-radius: 13px;
   cursor: pointer;
 }
-
+/* filterknapp */
 .filterKnapp:hover,
 .filterKnapp[aria-pressed="true"] {
   color: #fff;
   background: #514d2b;
 }
-
+/* filtervalg */
 #filterValg {
   display: none;
   width: 100%;
@@ -207,7 +208,7 @@ main {
   border: 1px solid #ddd;
   border-radius: 13px;
 }
-
+/* media for mindre skjermer */
 @media (max-width: 600px) {
   #filterValg {
     display: block;
@@ -217,7 +218,7 @@ main {
     display: none;
   }
 }
-
+/* legg til-knapp og fjern-knapp */
 .leggTilKnapp,
 .fjernKnapp {
   width: fit-content;
@@ -229,30 +230,30 @@ main {
   border: 0;
   cursor: pointer;
 }
-
+/* hover-effekt for knapper */
 .leggTilKnapp:hover,
 .fjernKnapp:hover {
   background: #222;
 }
-
+/* for GitHub-bilder */
 .imgK img {
   width: 48px;
   height: 48px;
   object-fit: contain;
 }
-
+/* for vanlige bilder */
 .bilde {
   border-radius: 6px;
 }
-
+/* tilbakeknapp med hover-effekt */
 .tilbake {
   transition: transform 0.2s, box-shadow 0.2s;
 }
-
+/* tilbakeknapp med hover-effekt */
 .tilbake a:hover {
   transform: translateY(-2px);
 }
-
+/* footer for nettsiden min */
 footer {
   justify-content: space-between;
   flex-wrap: wrap;
@@ -261,7 +262,7 @@ footer {
   border-top: 1px solid #ddd;
 }
 
-
+/* media for telefoner */
 @media (max-width: 600px) {
   body {
     padding: 12px;
