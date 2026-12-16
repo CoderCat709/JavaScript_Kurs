@@ -55,11 +55,12 @@
     </footer>
     <script src="produkter.js"></script>
     <script src="script.js"></script>
-    <script>
+    <script>  
+    // får elementer sin ID fra javascript
         const container = document.getElementById("produktContainer");
         const sokefelt = document.getElementById("sokefelt");
         const antallTreff = document.getElementById("antallTreff");
-
+    // en søkefunksjon
         function visProdukter(liste) {
             antallTreff.textContent = liste.length + " produkter funnet";
 
@@ -67,7 +68,7 @@
                 container.innerHTML = "<p>Ingen produkter funnet</p>";
                 return;
             }
-
+            // en container som oppretholder og får info fra javascritp 
             container.innerHTML = "";
             for (let produkt of liste) {
                 container.innerHTML += `
@@ -84,9 +85,9 @@
                 `;
             }
         }
-
+        // viser alle produkter hvis ingeneting søkes
         visProdukter(produkter);
-
+        // knapp for og legge ting til handlekruv 
         container.addEventListener("click", (event) => {
             if (event.target.classList.contains("leggTilKnapp")) {
                 event.preventDefault(); 

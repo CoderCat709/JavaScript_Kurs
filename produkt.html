@@ -26,6 +26,7 @@
     <main>
         <section id="produktDetalj" class="produkt"></section>
     </main>
+    <!-- footer -->
     <footer>
         <p>Eid og vedlikeholdt av Henrik Huseby</p>
         <a href="kontaktside.html">Kontakt Info</a>
@@ -33,9 +34,10 @@
 
     <script src="produkter.js"></script>
     <script>
+        // legger til id til produkte du clikket på 
         const id = new URLSearchParams(location.search).get("id");
         const produkt = produkter.find((vare) => vare.id === id);
-
+        // viser et spesefikk produkt som du clikket på i nettsiden 
         document.getElementById("produktDetalj").innerHTML = `
                 <a class="tilbake" href="produktside.html">Tilbake til produkter</a>
             <h2>${produkt.navn}</h2>
@@ -45,6 +47,7 @@
                 <button class="kjopsknapp" data-legg-i-handlekurv="${produkt.id}">Legg i handlekurv</button>
             `;
     </script>
+    <!-- link til javascript -->
     <script src="script.js"></script>
 </body>
 </html>
